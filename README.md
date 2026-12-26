@@ -12,6 +12,8 @@ Version 2.2 · 26 October 2026 · Lex et Ratio Working Paper LXR-2026-AIGOV-TRDE
 
 Also on ResearchGate: [researchgate.net/publication/397331898](https://www.researchgate.net/publication/397331898)
 
+Also on Lex et Ratio: [lexetratio.com/assets/papers/LXR-2026-AIGOV-TRDENC-WP_v2-2_2026-10-26.pdf](https://www.lexetratio.com/assets/papers/LXR-2026-AIGOV-TRDENC-WP_v2-2_2026-10-26.pdf)
+
 Working paper. Philosophy of AI with a legal angle. Not peer reviewed.
 
 ## Download
